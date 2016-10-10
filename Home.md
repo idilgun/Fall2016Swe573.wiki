@@ -6,7 +6,7 @@ This project is most generally a web application where users can get information
 
 Lower level requirements can be found [here](https://docs.google.com/document/d/1imTl5Wtcu5z6rXBSY1vNjAjvbuCy3B9k8qi-0aunM14/edit?usp=sharing).
 
-[Wireframes](https://peopleshealth.mybalsamiq.com/projects/peopleshealth/prototype/PeoplesHealth?key=f16a44124c89383af8c8f9fdff0091f4ba6e8d83)
+So far, I have created a simple design that meets the requirements linked above. The data flow and class diagrams will be deduced using [this simple design](https://peopleshealth.mybalsamiq.com/projects/peopleshealth/prototype/PeoplesHealth?key=f16a44124c89383af8c8f9fdff0091f4ba6e8d83)
 
 As a major aim of this course is to teach students time management and project planning skills, I will be documenting estimated and actual hours spent on tasks. This documentation can be found [here](https://docs.google.com/spreadsheets/d/1biVVAMCWMi1n-As73ILBY3L_rxqzZEKWJq7TcJ2Nl_4/edit?usp=sharing).
 
