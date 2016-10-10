@@ -1,7 +1,7 @@
 ## Introduction
 Here you can find details on the web project to be completed for the Bosphorus University Software Engineering course Software Development Practice.
 
-The application will be hosted on AWS, running JAVA on Tomcat. Right now this [link](http://custom-env.cex6x4pppm.eu-west-1.elasticbeanstalk.com/) is only single page description and it will grow into a web application. 
+The application will be hosted on AWS, running JAVA on Tomcat. Right now this [link](http://custom-env.cex6x4pppm.eu-west-1.elasticbeanstalk.com/) is only single page description but it will grow into a web application. 
 
 ## Requirements
 This project is most generally a web application where users can get information about what they eat. The highest level requirement is the user of the web application should to be inspired to undertake a healthier life style.
