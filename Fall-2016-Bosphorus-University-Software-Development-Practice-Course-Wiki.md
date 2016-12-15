@@ -18,3 +18,5 @@ As a major aim of this course is to teach students time management and project p
 
 I will be documenting the [resources] (References) I use with small notes for future reference.
 
+https://docs.google.com/document/d/1AVgbDWPJBjL4RLWvqCrGJMMHGvJpf9ELTXPPc89Qs5E/edit#
+
