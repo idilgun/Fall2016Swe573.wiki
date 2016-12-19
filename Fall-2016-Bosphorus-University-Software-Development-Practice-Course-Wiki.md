@@ -17,6 +17,3 @@ So far, I have created a simple design that meets the requirements linked above.
 As a major aim of this course is to teach students time management and project planning skills, I will be documenting estimated and actual hours spent on tasks. This documentation can be found [here](https://docs.google.com/spreadsheets/d/1biVVAMCWMi1n-As73ILBY3L_rxqzZEKWJq7TcJ2Nl_4/edit?usp=sharing).
 
 I will be documenting the [resources] (References) I use with small notes for future reference.
-
-https://docs.google.com/document/d/1AVgbDWPJBjL4RLWvqCrGJMMHGvJpf9ELTXPPc89Qs5E/edit#
-
